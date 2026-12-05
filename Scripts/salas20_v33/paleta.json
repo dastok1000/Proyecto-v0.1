@@ -1,0 +1,521 @@
+{
+  "proyecto": "KO-18 L_Salas20",
+  "autor": "Tobi",
+  "fecha": "2026-12-04",
+  "contrato": "CONTRATO.md sha256 d0fc85ef3b66844137ec6edb68c307c50b6352018352d29f43af8a7ec308132a",
+  "espacio_color": "sRGB D65; lineal = curva sRGB exacta (IEC 61966-2-1), 4 decimales, para FLinearColor",
+  "metodo": "Recocido simulado desde Kelly 22 (sin blanco/negro/gris) + 1; objetivo: max ΔE2000 mínima normal y bajo Machado 2009 severidad 1.0; croma Lab ≥25 para no confundir con neutros",
+  "colores": [
+    {
+      "id": 1,
+      "indice_sala": 0,
+      "nombre": "verde salvia",
+      "hex": "#80AF88",
+      "srgb_255": [
+        128,
+        175,
+        136
+      ],
+      "lineal": [
+        0.2159,
+        0.4287,
+        0.2462
+      ]
+    },
+    {
+      "id": 2,
+      "indice_sala": 1,
+      "nombre": "turquesa oscuro",
+      "hex": "#238C8E",
+      "srgb_255": [
+        35,
+        140,
+        142
+      ],
+      "lineal": [
+        0.0168,
+        0.2623,
+        0.2705
+      ]
+    },
+    {
+      "id": 3,
+      "indice_sala": 2,
+      "nombre": "ocre oliva",
+      "hex": "#927B02",
+      "srgb_255": [
+        146,
+        123,
+        2
+      ],
+      "lineal": [
+        0.2874,
+        0.1981,
+        0.0006
+      ]
+    },
+    {
+      "id": 4,
+      "indice_sala": 3,
+      "nombre": "rosa pálido",
+      "hex": "#FFC0E3",
+      "srgb_255": [
+        255,
+        192,
+        227
+      ],
+      "lineal": [
+        1.0,
+        0.5271,
+        0.7682
+      ]
+    },
+    {
+      "id": 5,
+      "indice_sala": 4,
+      "nombre": "verde intenso",
+      "hex": "#00C12B",
+      "srgb_255": [
+        0,
+        193,
+        43
+      ],
+      "lineal": [
+        0.0,
+        0.5333,
+        0.0242
+      ]
+    },
+    {
+      "id": 6,
+      "indice_sala": 5,
+      "nombre": "vainilla",
+      "hex": "#F8E797",
+      "srgb_255": [
+        248,
+        231,
+        151
+      ],
+      "lineal": [
+        0.9387,
+        0.7991,
+        0.3095
+      ]
+    },
+    {
+      "id": 7,
+      "indice_sala": 6,
+      "nombre": "verde botella",
+      "hex": "#19553A",
+      "srgb_255": [
+        25,
+        85,
+        58
+      ],
+      "lineal": [
+        0.0097,
+        0.0908,
+        0.0423
+      ]
+    },
+    {
+      "id": 8,
+      "indice_sala": 7,
+      "nombre": "ciruela",
+      "hex": "#800B64",
+      "srgb_255": [
+        128,
+        11,
+        100
+      ],
+      "lineal": [
+        0.2159,
+        0.0033,
+        0.1274
+      ]
+    },
+    {
+      "id": 9,
+      "indice_sala": 8,
+      "nombre": "azul acero",
+      "hex": "#256696",
+      "srgb_255": [
+        37,
+        102,
+        150
+      ],
+      "lineal": [
+        0.0185,
+        0.1329,
+        0.305
+      ]
+    },
+    {
+      "id": 10,
+      "indice_sala": 9,
+      "nombre": "azul cobalto",
+      "hex": "#0234AC",
+      "srgb_255": [
+        2,
+        52,
+        172
+      ],
+      "lineal": [
+        0.0006,
+        0.0343,
+        0.4125
+      ]
+    },
+    {
+      "id": 11,
+      "indice_sala": 10,
+      "nombre": "terracota",
+      "hex": "#C1675C",
+      "srgb_255": [
+        193,
+        103,
+        92
+      ],
+      "lineal": [
+        0.5333,
+        0.1356,
+        0.107
+      ]
+    },
+    {
+      "id": 12,
+      "indice_sala": 11,
+      "nombre": "rosa chicle",
+      "hex": "#FF6AB7",
+      "srgb_255": [
+        255,
+        106,
+        183
+      ],
+      "lineal": [
+        1.0,
+        0.1441,
+        0.4735
+      ]
+    },
+    {
+      "id": 13,
+      "indice_sala": 12,
+      "nombre": "granate",
+      "hex": "#7C0C00",
+      "srgb_255": [
+        124,
+        12,
+        0
+      ],
+      "lineal": [
+        0.2016,
+        0.0037,
+        0.0
+      ]
+    },
+    {
+      "id": 14,
+      "indice_sala": 13,
+      "nombre": "violeta",
+      "hex": "#A100ED",
+      "srgb_255": [
+        161,
+        0,
+        237
+      ],
+      "lineal": [
+        0.3564,
+        0.0,
+        0.8469
+      ]
+    },
+    {
+      "id": 15,
+      "indice_sala": 14,
+      "nombre": "lavanda",
+      "hex": "#7D7FF1",
+      "srgb_255": [
+        125,
+        127,
+        241
+      ],
+      "lineal": [
+        0.2051,
+        0.2122,
+        0.8796
+      ]
+    },
+    {
+      "id": 16,
+      "indice_sala": 15,
+      "nombre": "frambuesa",
+      "hex": "#B43057",
+      "srgb_255": [
+        180,
+        48,
+        87
+      ],
+      "lineal": [
+        0.4564,
+        0.0296,
+        0.0953
+      ]
+    },
+    {
+      "id": 17,
+      "indice_sala": 16,
+      "nombre": "celeste",
+      "hex": "#77B4F4",
+      "srgb_255": [
+        119,
+        180,
+        244
+      ],
+      "lineal": [
+        0.1845,
+        0.4564,
+        0.9047
+      ]
+    },
+    {
+      "id": 18,
+      "indice_sala": 17,
+      "nombre": "verde menta",
+      "hex": "#C7F3CB",
+      "srgb_255": [
+        199,
+        243,
+        203
+      ],
+      "lineal": [
+        0.5711,
+        0.8963,
+        0.5972
+      ]
+    },
+    {
+      "id": 19,
+      "indice_sala": 18,
+      "nombre": "canela",
+      "hex": "#8A561D",
+      "srgb_255": [
+        138,
+        86,
+        29
+      ],
+      "lineal": [
+        0.2542,
+        0.0931,
+        0.0123
+      ]
+    },
+    {
+      "id": 20,
+      "indice_sala": 19,
+      "nombre": "verde lima",
+      "hex": "#88FF00",
+      "srgb_255": [
+        136,
+        255,
+        0
+      ],
+      "lineal": [
+        0.2462,
+        1.0,
+        0.0
+      ]
+    }
+  ],
+  "neutros": {
+    "paredes": {
+      "hex": "#9A968E",
+      "srgb_255": [
+        154,
+        150,
+        142
+      ],
+      "lineal": [
+        0.3231,
+        0.305,
+        0.2705
+      ],
+      "uso": "paredes interiores"
+    },
+    "suelo": {
+      "hex": "#5C5853",
+      "srgb_255": [
+        92,
+        88,
+        83
+      ],
+      "lineal": [
+        0.107,
+        0.0976,
+        0.0865
+      ],
+      "uso": "suelo (fuera de la baldosa)"
+    },
+    "techo": {
+      "hex": "#C9C6BF",
+      "srgb_255": [
+        201,
+        198,
+        191
+      ],
+      "lineal": [
+        0.5841,
+        0.5647,
+        0.521
+      ],
+      "uso": "techo"
+    }
+  },
+  "portal": {
+    "hex": "#00E5FF",
+    "srgb_255": [
+      0,
+      229,
+      255
+    ],
+    "lineal": [
+      0.0,
+      0.7835,
+      1.0
+    ],
+    "uso": "BP_Portal (emisivo recomendado)",
+    "deltaE2000_min_vs_neutros": 25.94,
+    "deltaE2000_min_vs_20": {
+      "normal": 20.78,
+      "deuteranopia": 8.66,
+      "protanopia": 4.97,
+      "tritanopia": 9.67
+    }
+  },
+  "metricas": {
+    "normal": {
+      "deltaE2000_min": 17.0,
+      "par_peor": [
+        9,
+        10
+      ],
+      "pares_mas_cercanos": [
+        {
+          "ids": [
+            9,
+            10
+          ],
+          "deltaE2000": 17.0
+        },
+        {
+          "ids": [
+            11,
+            16
+          ],
+          "deltaE2000": 17.1
+        },
+        {
+          "ids": [
+            5,
+            20
+          ],
+          "deltaE2000": 17.1
+        }
+      ],
+      "deltaE2000_min_vs_neutros_y_portal": 19.86
+    },
+    "deuteranopia": {
+      "deltaE2000_min": 10.53,
+      "par_peor": [
+        6,
+        20
+      ],
+      "pares_mas_cercanos": [
+        {
+          "ids": [
+            6,
+            20
+          ],
+          "deltaE2000": 10.53
+        },
+        {
+          "ids": [
+            14,
+            15
+          ],
+          "deltaE2000": 10.57
+        },
+        {
+          "ids": [
+            9,
+            14
+          ],
+          "deltaE2000": 10.66
+        }
+      ],
+      "deltaE2000_min_vs_neutros_y_portal": 6.78
+    },
+    "protanopia": {
+      "deltaE2000_min": 10.56,
+      "par_peor": [
+        8,
+        10
+      ],
+      "pares_mas_cercanos": [
+        {
+          "ids": [
+            8,
+            10
+          ],
+          "deltaE2000": 10.56
+        },
+        {
+          "ids": [
+            6,
+            18
+          ],
+          "deltaE2000": 10.62
+        },
+        {
+          "ids": [
+            9,
+            14
+          ],
+          "deltaE2000": 10.77
+        }
+      ],
+      "deltaE2000_min_vs_neutros_y_portal": 4.97
+    },
+    "tritanopia": {
+      "deltaE2000_min": 10.47,
+      "par_peor": [
+        16,
+        19
+      ],
+      "pares_mas_cercanos": [
+        {
+          "ids": [
+            16,
+            19
+          ],
+          "deltaE2000": 10.47
+        },
+        {
+          "ids": [
+            18,
+            20
+          ],
+          "deltaE2000": 10.56
+        },
+        {
+          "ids": [
+            11,
+            12
+          ],
+          "deltaE2000": 10.59
+        }
+      ],
+      "deltaE2000_min_vs_neutros_y_portal": 9.67
+    }
+  }
+}

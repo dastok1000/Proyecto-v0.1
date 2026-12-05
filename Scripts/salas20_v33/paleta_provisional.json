@@ -1,0 +1,27 @@
+{
+  "_aviso": "PROVISIONAL (Deidara, KO-18). Tabla temporal hasta que Tobi entregue la definitiva en partes/tobi/paleta.json. NO es la paleta optimizada de Tobi.",
+  "provisional": true,
+  "neutros": {"paredes": "#9A968E", "suelo": "#5C5853", "techo": "#C9C6BF"},
+  "colores": [
+    {"nombre": "Rojo", "hex": "#e6194b"},
+    {"nombre": "Verde", "hex": "#3cb44b"},
+    {"nombre": "Amarillo", "hex": "#ffe119"},
+    {"nombre": "Azul", "hex": "#4363d8"},
+    {"nombre": "Naranja", "hex": "#f58231"},
+    {"nombre": "Morado", "hex": "#911eb4"},
+    {"nombre": "Cian", "hex": "#42d4f4"},
+    {"nombre": "Magenta", "hex": "#f032e6"},
+    {"nombre": "Lima", "hex": "#bfef45"},
+    {"nombre": "Rosa", "hex": "#fabed4"},
+    {"nombre": "Turquesa", "hex": "#469990"},
+    {"nombre": "Lavanda", "hex": "#dcbeff"},
+    {"nombre": "Marrón", "hex": "#9a6324"},
+    {"nombre": "Granate", "hex": "#800000"},
+    {"nombre": "Menta", "hex": "#aaffc3"},
+    {"nombre": "Oliva", "hex": "#808000"},
+    {"nombre": "Albaricoque", "hex": "#ffd8b1"},
+    {"nombre": "Azul marino", "hex": "#000075"},
+    {"nombre": "Gris", "hex": "#808080"},
+    {"nombre": "Negro", "hex": "#1a1a1a"}
+  ]
+}
